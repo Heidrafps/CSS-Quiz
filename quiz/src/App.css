@@ -1,0 +1,66 @@
+body{
+  background-color: #d3fff0;
+}
+
+#heading{
+  text-align: center;
+  font-size: 3rem;
+  font-family: monospace
+}
+
+.prompt-heading{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#title{
+  font-size: 2rem;
+  font-family: monospace;
+  
+}
+
+#randomize-button{
+  margin-left: 1rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  height: 2rem;
+  box-shadow: 0px 5px 10px rgba(44, 169, 252, 0.8);
+  transition: all 0.2s ease;
+}
+
+#randomize-button:hover{
+  cursor: pointer;
+  background-color: rgb(142, 209, 253);
+  box-shadow: 0px 5px 10px rgba(44, 169, 252, 1);
+}
+
+.prompt{
+  font-size: 1.5rem;
+  font-family: monospace;
+  border: solid 2px;
+  border-color: grey;
+  padding: 1rem;
+  display:inline-block;
+}
+
+
+.textbox{
+  display:flex;
+  gap: 1rem;
+}
+.textbox input {
+  border-radius: 5px;
+  border: solid 3px;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.textbox input.incorrect {
+  border: solid 3px red;
+}
+
+.textbox input.correct {
+  border: solid 3px green;
+}
+
